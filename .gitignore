@@ -1,0 +1,14 @@
+# Arduino IDE / arduino-cli build artifacts
+build/
+*.hex
+*.elf
+*.eep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace
+.idea/
